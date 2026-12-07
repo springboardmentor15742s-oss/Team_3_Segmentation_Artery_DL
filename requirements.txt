@@ -1,0 +1,50 @@
+# Core dependencies
+monai
+matplotlib
+scikit-image
+SimpleITK>=2.2.1
+nibabel
+tqdm
+scipy
+ipympl
+opencv-python
+jupyterlab
+ipywidgets
+
+# Optional dependencies
+pycocotools
+onnx
+onnxruntime
+
+# Development dependencies
+flake8
+isort
+black
+mypy
+
+# PyTorch - install manually from https://pytorch.org/get-started/locally/
+# for your specific CUDA version. Example for CUDA 11.8:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Additional dependencies
+packaging
+timm>=0.9.0
+pytest
+chardet
+yacs
+termcolor
+submitit
+tensorboardX
+scikit-learn
+thop
+h5py
+medpy
+
+# NOTE: mamba_ssm, causal_conv1d, and triton require Linux + CUDA.
+# On Windows, use WSL2 to install these:
+#   pip install causal_conv1d==1.0.0
+#   pip install mamba_ssm==1.0.1
+# Pre-built wheels: https://github.com/state-spaces/mamba
